@@ -1,0 +1,2 @@
+in secureStorage we are storing the token
+in asyncStorage we are storing the user profile and engagement data
